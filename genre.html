@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genre Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="allmovies.html">All Movies</a>
+    <a href="watchlist.html">Watchlist</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <button onclick="history.back()">⬅ Back</button>
+  <h1 id="genreTitle">Movies</h1>
+  <div id="movies" class="grid"></div>
+
+  <script src="app.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const genre = params.get("genre");
+    document.getElementById("genreTitle").textContent = genre + " Movies";
+    loadMoviesByGenre(genre);
+  </script>
+</body>
+</html>

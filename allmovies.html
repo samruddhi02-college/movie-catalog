@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="allmovies.html">All Movies</a>
+    <a href="watchlist.html">Watchlist</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>All Movies</h1>
+
+  <input type="text" id="searchInput" placeholder="Search movies..." onkeyup="searchMovies()">
+
+  <div id="allMovies" class="grid"></div>
+
+  <script src="app.js"></script>
+  <script>
+    loadAllMovies();
+  </script>
+</body>
+</html>
